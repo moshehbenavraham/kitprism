@@ -1,0 +1,17 @@
+# Stackwise — robots.txt
+# The marketing landing is public; the demo/app routes under /app/* are not
+# meant for indexing (they require client-side demo mode and serve transient
+# in-memory data).
+
+User-agent: *
+Allow: /$
+Allow: /sitemap.xml
+Allow: /robots.txt
+Allow: /social-card.svg
+Allow: /favicon.svg
+Disallow: /app/
+Disallow: /api/
+
+# Update SITE_URL in src/lib/site-config.ts and re-export, then regenerate
+# this absolute URL when the production domain changes.
+Sitemap: https://stackwise.app/sitemap.xml
